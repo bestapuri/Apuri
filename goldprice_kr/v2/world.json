@@ -7,11 +7,11 @@
     "bid_price": 3651.08,
     "price_change_24h": 0,
     "krw_per_gram": 157087,
-    "krw_per_gram_change_24h": -81.15,
+    "krw_per_gram_change_24h": 0,
     "usd_krw": 1333.47,
-    "usd_krw_change": -0.69,
+    "usd_krw_change": 0,
     "premium_pct": 6.95,
-    "date": "2026-11-28"
+    "date": "2026-11-29"
   },
   {
     "id": "XAG",
@@ -21,11 +21,11 @@
     "bid_price": 43.74,
     "price_change_24h": 0,
     "krw_per_gram": 1882,
-    "krw_per_gram_change_24h": -0.97,
+    "krw_per_gram_change_24h": 0,
     "usd_krw": 1333.47,
-    "usd_krw_change": -0.69,
+    "usd_krw_change": 0,
     "premium_pct": 9.14,
-    "date": "2026-11-28"
+    "date": "2026-11-29"
   },
   {
     "id": "XPT",
@@ -35,10 +35,10 @@
     "bid_price": 1326.22,
     "price_change_24h": 0,
     "krw_per_gram": 57191.32,
-    "krw_per_gram_change_24h": -29.59,
+    "krw_per_gram_change_24h": 0,
     "usd_krw": 1333.47,
-    "usd_krw_change": -0.69,
+    "usd_krw_change": 0,
     "premium_pct": 7.24,
-    "date": "2026-11-28"
+    "date": "2026-11-29"
   }
 ]
