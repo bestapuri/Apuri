@@ -4,18 +4,18 @@
     "symbol": "₩/g",
     "name": "금",
     "image": "https://raw.githubusercontent.com/bestapuri/Apuri/refs/heads/main/goldprice_kr/v2/goldicon.png",
-    "current_price": 170400,
-    "price_change_24h": -2400,
-    "price_change_percentage_24h": -2400
+    "current_price": 172000,
+    "price_change_24h": 1600,
+    "price_change_percentage_24h": 1600
   },
   {
     "id": "TVC:SILVER",
     "symbol": "₩/g",
     "name": "은",
     "image": "https://raw.githubusercontent.com/bestapuri/Apuri/refs/heads/main/goldprice_kr/v2/silvericon.png",
-    "current_price": 2106,
-    "price_change_24h": -88,
-    "price_change_percentage_24h": -88
+    "current_price": 2128,
+    "price_change_24h": 22,
+    "price_change_percentage_24h": 22
   },
   {
     "id": "TVC:PLATINUM",
@@ -23,7 +23,7 @@
     "name": "백금",
     "image": "https://raw.githubusercontent.com/bestapuri/Apuri/refs/heads/main/goldprice_kr/v2/platinumicon.png",
     "current_price": 62133,
-    "price_change_24h": -1067,
-    "price_change_percentage_24h": -1067
+    "price_change_24h": 0,
+    "price_change_percentage_24h": 0
   }
 ]
