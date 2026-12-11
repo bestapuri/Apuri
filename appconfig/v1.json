@@ -1,0 +1,366 @@
+{
+ "_doc": "Shared config for all apps. min_version.{android,ios}: installs older than this are forced to update (blank = off). android=null means not on Google Play. related: apps promoted inside this app; locales = device system language codes.",
+ "apps": {
+  "goldprice": {
+   "name": {
+    "en": "GoldPrice Japan",
+    "ja": "金価格 - ゴールド相場チャート"
+   },
+   "tagline": {
+    "en": "Japan gold, silver & platinum prices",
+    "ja": "金・銀・プラチナの日本国内価格をチェック",
+    "ko": "일본 금·은·백금 시세",
+    "vi": "Giá vàng, bạc, bạch kim Nhật Bản",
+    "zh": "日本黄金、白银、铂金行情"
+   },
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6b/05/f0/6b05f025-30f7-4f88-d09d-b7a928f6fe74/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+   "ios": "6467774389",
+   "android": null,
+   "min_version": {
+    "android": "",
+    "ios": ""
+   },
+   "related": [
+    {
+     "app": "krgoldprice",
+     "locales": [
+      "ko"
+     ]
+    }
+   ]
+  },
+  "krgoldprice": {
+   "name": {
+    "en": "GoldPrice Korea",
+    "ko": "GoldPrice - 금 가격",
+    "ja": "GoldPrice 韓国金相場"
+   },
+   "tagline": {
+    "en": "Korean gold prices at a glance",
+    "ja": "韓国の金価格をまとめてチェック",
+    "ko": "한국 금 시세를 한눈에",
+    "vi": "Giá vàng Hàn Quốc",
+    "zh": "韩国黄金价格一览"
+   },
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fe/97/63/fe97634c-2bc1-a313-8e1c-2612bcad7891/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+   "ios": "6742741428",
+   "android": "com.jp.krgoldprice",
+   "min_version": {
+    "android": "",
+    "ios": ""
+   },
+   "related": [
+    {
+     "app": "goldprice",
+     "locales": [
+      "ja"
+     ]
+    }
+   ]
+  },
+  "easy_de": {
+   "name": {
+    "en": "Easy German",
+    "ja": "かんたんドイツ語",
+    "de": "Einfach Deutsch"
+   },
+   "tagline": {
+    "en": "Learn German with flashcards",
+    "ja": "フラッシュカードでドイツ語を学ぶ",
+    "ko": "플래시카드로 독일어 배우기",
+    "vi": "Học tiếng Đức bằng thẻ ghi nhớ",
+    "zh": "用单词卡学德语"
+   },
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/01/55/b9/0155b9c8-cba9-770c-0367-abc9d0b98a1f/AppIcon-de-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+   "ios": "6740536453",
+   "android": null,
+   "min_version": {
+    "android": "",
+    "ios": ""
+   },
+   "related": [
+    "easy_ja",
+    "easy_ko",
+    "easy_zh"
+   ]
+  },
+  "easy_ja": {
+   "name": {
+    "en": "Easy Japanese",
+    "ja": "かんたん日本語"
+   },
+   "tagline": {
+    "en": "Learn Japanese with flashcards",
+    "ja": "フラッシュカードで日本語を学ぶ",
+    "ko": "플래시카드로 일본어 배우기",
+    "vi": "Học tiếng Nhật bằng thẻ ghi nhớ",
+    "zh": "用单词卡学日语"
+   },
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1f/e6/b6/1fe6b66c-599b-32c3-293a-60253b50816f/AppIcon-ja-0-0-1x_U007emarketing-0-8-0-0-85-220.png/512x512bb.jpg",
+   "ios": "6503006107",
+   "android": "com.app.learning.quiz.flashcard.ja",
+   "min_version": {
+    "android": "",
+    "ios": ""
+   },
+   "related": [
+    "jlpt",
+    "flashcard_ja",
+    "easy_ko",
+    "easy_zh"
+   ]
+  },
+  "easy_ko": {
+   "name": {
+    "en": "Easy Korean",
+    "ko": "쉬운 한국어"
+   },
+   "tagline": {
+    "en": "Learn Korean with flashcards",
+    "ja": "フラッシュカードで韓国語を学ぶ",
+    "ko": "플래시카드로 한국어 배우기",
+    "vi": "Học tiếng Hàn bằng thẻ ghi nhớ",
+    "zh": "用单词卡学韩语"
+   },
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/16/e9/eb/16e9ebb6-079e-e40f-c055-e05f3b44be3e/AppIcon-kr-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+   "ios": "6502196403",
+   "android": "com.app.learning.quiz.flashcard.kr",
+   "min_version": {
+    "android": "",
+    "ios": ""
+   },
+   "related": [
+    "easy_ja",
+    "easy_zh",
+    "easy_th",
+    "easy_de"
+   ]
+  },
+  "easy_zh": {
+   "name": {
+    "en": "Easy Chinese",
+    "zh": "轻松学中文"
+   },
+   "tagline": {
+    "en": "Learn Chinese with flashcards",
+    "ja": "フラッシュカードで中国語を学ぶ",
+    "ko": "플래시카드로 중국어 배우기",
+    "vi": "Học tiếng Trung bằng thẻ ghi nhớ",
+    "zh": "用单词卡学中文"
+   },
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/61/5c/16/615c16cc-e30e-992a-9da6-1bc1756441df/AppIcon-zh-0-0-1x_U007emarketing-0-8-0-0-85-220.png/512x512bb.jpg",
+   "ios": "6502358169",
+   "android": "com.app.learning.quiz.flashcard.zh",
+   "min_version": {
+    "android": "",
+    "ios": ""
+   },
+   "related": [
+    "easy_ja",
+    "easy_ko",
+    "easy_th",
+    "easy_de"
+   ]
+  },
+  "easy_th": {
+   "name": {
+    "en": "Easy Thai",
+    "th": "ภาษาไทยง่ายๆ"
+   },
+   "tagline": {
+    "en": "Learn Thai with flashcards",
+    "ja": "フラッシュカードでタイ語を学ぶ",
+    "ko": "플래시카드로 태국어 배우기",
+    "vi": "Học tiếng Thái bằng thẻ ghi nhớ",
+    "zh": "用单词卡学泰语"
+   },
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f3/b0/29/f3b029b4-ad6d-7c45-26c4-2191871f0fbc/AppIcon-th-0-0-1x_U007emarketing-0-7-0-0-85-220.png/512x512bb.jpg",
+   "ios": "6504832036",
+   "android": null,
+   "min_version": {
+    "android": "",
+    "ios": ""
+   },
+   "related": [
+    "easy_ja",
+    "easy_ko",
+    "easy_zh"
+   ]
+  },
+  "jlpt": {
+   "name": {
+    "en": "JLPT Kanji Quiz",
+    "ja": "JLPT 漢字クイズ"
+   },
+   "tagline": {
+    "en": "Kanji quizzes for every JLPT level",
+    "ja": "JLPTレベル別の漢字クイズ",
+    "ko": "JLPT 레벨별 한자 퀴즈",
+    "vi": "Đố kanji theo cấp độ JLPT",
+    "zh": "按JLPT级别的汉字测验"
+   },
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/28/48/f0/2848f0c3-b43f-8f29-a5a5-1f91ed738b66/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+   "ios": "6501992697",
+   "android": "com.app.jlpt.quiz.flashcard",
+   "min_version": {
+    "android": "",
+    "ios": ""
+   },
+   "related": [
+    "easy_ja",
+    "flashcard_ja"
+   ]
+  },
+  "flashcard_ja": {
+   "name": {
+    "en": "Flashcard Japanese",
+    "ja": "フラッシュカード日本語"
+   },
+   "tagline": {
+    "en": "Japanese basics for beginners",
+    "ja": "初心者向けの日本語フラッシュカード",
+    "ko": "초보자를 위한 일본어 카드",
+    "vi": "Tiếng Nhật cơ bản cho người mới",
+    "zh": "适合初学者的日语单词卡"
+   },
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d7/19/0b/d7190b2e-fc43-b0d1-4a88-82af2f33ca66/AppIcon-ja-0-0-1x_U007emarketing-0-7-0-0-85-220.png/512x512bb.jpg",
+   "ios": "6501990772",
+   "android": null,
+   "min_version": {
+    "android": "",
+    "ios": ""
+   },
+   "related": [
+    "jlpt",
+    "easy_ja"
+   ]
+  },
+  "dino": {
+   "name": {
+    "en": "Dino Quiz",
+    "ja": "恐竜クイズ"
+   },
+   "tagline": {
+    "en": "Test your dinosaur knowledge",
+    "ja": "恐竜の知識をクイズで試そう",
+    "ko": "공룡 퀴즈로 지식 테스트",
+    "vi": "Đố vui về khủng long",
+    "zh": "恐龙知识小测验"
+   },
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/13/aa/89/13aa8949-8bc9-dfa1-407e-97bae61c5b0a/AppIcon-ja-0-0-1x_U007emarketing-0-7-0-0-85-220.png/512x512bb.jpg",
+   "ios": "6502238833",
+   "android": "com.app.dinoquiz.flashcard.quiz",
+   "min_version": {
+    "android": "",
+    "ios": ""
+   },
+   "related": [
+    "solar",
+    "flags"
+   ]
+  },
+  "solar": {
+   "name": {
+    "en": "Solar System Quiz",
+    "ja": "太陽系クイズ"
+   },
+   "tagline": {
+    "en": "Quiz and flashcards about space",
+    "ja": "宇宙のクイズとフラッシュカード",
+    "ko": "우주 퀴즈와 플래시카드",
+    "vi": "Đố vui và thẻ học về vũ trụ",
+    "zh": "太空知识测验与单词卡"
+   },
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/85/62/fa/8562fa48-5fec-2e70-24e3-cfec287c5d19/AppIcon-ja-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+   "ios": "6502261419",
+   "android": "com.app.solarsystem.flashcard.quiz",
+   "min_version": {
+    "android": "",
+    "ios": ""
+   },
+   "related": [
+    "dino",
+    "flags"
+   ]
+  },
+  "flags": {
+   "name": {
+    "en": "Guess the Flags",
+    "ja": "国旗クイズ"
+   },
+   "tagline": {
+    "en": "Guess flags from around the world",
+    "ja": "世界の国旗を当てよう",
+    "ko": "세계 국기 맞히기",
+    "vi": "Đoán quốc kỳ các nước",
+    "zh": "猜猜世界各国国旗"
+   },
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/71/84/71/718471cb-1af7-5ad2-9841-0e9976a81af5/AppIcon-ja-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+   "ios": "6501992279",
+   "android": "com.app.guessflag.quiz.country",
+   "min_version": {
+    "android": "",
+    "ios": ""
+   },
+   "related": [
+    "dino",
+    "solar",
+    "easy_ja"
+   ]
+  },
+  "pokeca": {
+   "name": {
+    "en": "NowPokeca",
+    "ja": "NowPokeca ポケカ入荷"
+   },
+   "tagline": {
+    "en": "Pokemon card restock alerts",
+    "ja": "ポケカの入荷情報をお知らせ"
+   },
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ef/b0/a2/efb0a2e1-cab7-9a1b-e42c-6da36f02f9ac/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+   "ios": "6469001897",
+   "android": "com.app.market.pokeca.nyuka",
+   "min_version": {
+    "android": "",
+    "ios": ""
+   },
+   "related": []
+  },
+  "submanage": {
+   "name": {
+    "en": "PlanPocket",
+    "ja": "プランポケット"
+   },
+   "tagline": {
+    "en": "Manage your subscriptions",
+    "ja": "サブスクをまとめて管理"
+   },
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/40/6c/7c/406c7c53-1380-685c-7456-185965edd76e/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/512x512bb.jpg",
+   "ios": "6752988572",
+   "android": "com.jp.subsmanage",
+   "min_version": {
+    "android": "",
+    "ios": ""
+   },
+   "related": []
+  },
+  "music": {
+   "name": {
+    "en": "Retro Player",
+    "ja": "Retro Player"
+   },
+   "tagline": {
+    "en": "Local music player",
+    "ja": "端末内の音楽プレーヤー"
+   },
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/28/f2/15/28f21557-b631-8f69-3c02-e9001f33b1e9/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+   "ios": "6743174253",
+   "android": "com.jp.app.retroplayer",
+   "min_version": {
+    "android": "",
+    "ios": ""
+   },
+   "related": []
+  }
+ }
+}
