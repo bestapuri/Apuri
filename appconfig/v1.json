@@ -15,7 +15,7 @@
    },
    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6b/05/f0/6b05f025-30f7-4f88-d09d-b7a928f6fe74/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
    "ios": "6467774389",
-   "android": null,
+   "android": "com.app.market.goldprice.chart.dummy",
    "min_version": {
     "android": "",
     "ios": ""
