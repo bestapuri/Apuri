@@ -3,211 +3,211 @@
     {
       "id": 1,
       "title": "BTC/JPY",
-      "copyright": "7,713,877円",
-      "expiration_date": "+1.08%",
+      "copyright": "7,685,103円",
+      "expiration_date": "-0.38%",
       "catchcopy": "ビットコイン"
     },
     {
       "id": 2,
       "title": "ETH/JPY",
-      "copyright": "238,124円",
-      "expiration_date": "+0.94%",
+      "copyright": "239,584円",
+      "expiration_date": "+0.57%",
       "catchcopy": "イーサリアム"
     },
     {
       "id": 3,
       "title": "XRP/JPY",
-      "copyright": "126.78円",
-      "expiration_date": "+0.78%",
+      "copyright": "127.53円",
+      "expiration_date": "+0.56%",
       "catchcopy": "エックスアールピー（XRP）"
     },
     {
       "id": 4,
       "title": "SOL/JPY",
-      "copyright": "9,257円",
-      "expiration_date": "-0.08%",
+      "copyright": "9,293円",
+      "expiration_date": "+0.38%",
       "catchcopy": "ソラナ"
     },
     {
       "id": 5,
       "title": "TRX/JPY",
-      "copyright": "44.09円",
-      "expiration_date": "+1.82%",
+      "copyright": "44.66円",
+      "expiration_date": "+1.27%",
       "catchcopy": "トロン"
     },
     {
       "id": 6,
       "title": "GRAM/JPY",
-      "copyright": "126.3円",
-      "expiration_date": "+1.69%",
+      "copyright": "125.0円",
+      "expiration_date": "-0.95%",
       "catchcopy": "グラム"
     },
     {
       "id": 7,
       "title": "ATOM/JPY",
-      "copyright": "164.2円",
-      "expiration_date": "+1.36%",
+      "copyright": "159.1円",
+      "expiration_date": "-3.11%",
       "catchcopy": "コスモス"
     },
     {
       "id": 8,
       "title": "XDC/JPY",
-      "copyright": "3.87円",
-      "expiration_date": "-1.02%",
+      "copyright": "3.88円",
+      "expiration_date": "+0.26%",
       "catchcopy": "XDCネットワーク"
     },
     {
       "id": 9,
       "title": "DOGE/JPY",
-      "copyright": "7.70円",
-      "expiration_date": "+0.79%",
+      "copyright": "7.72円",
+      "expiration_date": "+0.26%",
       "catchcopy": "ドージコイン"
     },
     {
       "id": 10,
       "title": "SHIB/JPY",
-      "copyright": "0.0005224円",
-      "expiration_date": "+0.08%",
+      "copyright": "0.0005263円",
+      "expiration_date": "+0.75%",
       "catchcopy": "シバイヌ"
     },
     {
       "id": 11,
       "title": "PEPE/JPY",
-      "copyright": "0.000579円",
-      "expiration_date": "+0.17%",
+      "copyright": "0.000590円",
+      "expiration_date": "+2.08%",
       "catchcopy": "ペペ"
     },
     {
       "id": 12,
       "title": "XLM/JPY",
-      "copyright": "19.878円",
-      "expiration_date": "+0.54%",
+      "copyright": "19.852円",
+      "expiration_date": "-0.15%",
       "catchcopy": "ステラルーメン"
     },
     {
       "id": 13,
       "title": "LINK/JPY",
-      "copyright": "1,157円",
-      "expiration_date": "-0.43%",
+      "copyright": "1,166円",
+      "expiration_date": "+0.69%",
       "catchcopy": "チェーンリンク"
     },
     {
       "id": 14,
       "title": "AVAX/JPY",
       "copyright": "937円",
-      "expiration_date": "+0.43%",
+      "expiration_date": "0.00%",
       "catchcopy": "アバランチ"
     },
     {
       "id": 15,
       "title": "BCH/JPY",
-      "copyright": "29,989円",
-      "expiration_date": "+0.36%",
+      "copyright": "29,911円",
+      "expiration_date": "-0.29%",
       "catchcopy": "ビットコインキャッシュ"
     },
     {
       "id": 16,
       "title": "LTC/JPY",
-      "copyright": "6,460円",
-      "expiration_date": "+5.42%",
+      "copyright": "6,448円",
+      "expiration_date": "-0.19%",
       "catchcopy": "ライトコイン"
     },
     {
       "id": 17,
       "title": "DOT/JPY",
-      "copyright": "88円",
-      "expiration_date": "0.00%",
+      "copyright": "90円",
+      "expiration_date": "+2.27%",
       "catchcopy": "ポルカドット"
     },
     {
       "id": 18,
       "title": "ETC/JPY",
-      "copyright": "755円",
-      "expiration_date": "+2.03%",
+      "copyright": "798円",
+      "expiration_date": "+5.84%",
       "catchcopy": "イーサリアムクラシック"
     },
     {
       "id": 19,
       "title": "POL/JPY",
-      "copyright": "10.11円",
-      "expiration_date": "-0.30%",
+      "copyright": "9.98円",
+      "expiration_date": "-1.29%",
       "catchcopy": "ポリゴンエコシステムトークン"
     },
     {
       "id": 20,
       "title": "MATIC/JPY",
-      "copyright": "10.70円",
-      "expiration_date": "+0.94%",
+      "copyright": "10.41円",
+      "expiration_date": "-3.61%",
       "catchcopy": "ポリゴン"
     },
     {
       "id": 21,
       "title": "SKY/JPY",
-      "copyright": "6.77円",
-      "expiration_date": "+4.80%",
+      "copyright": "7.03円",
+      "expiration_date": "+3.69%",
       "catchcopy": "スカイ"
     },
     {
       "id": 22,
       "title": "MKR/JPY",
-      "copyright": "152,064.93円",
-      "expiration_date": "+4.77%",
+      "copyright": "157,705.36円",
+      "expiration_date": "+3.66%",
       "catchcopy": "メイカー"
     },
     {
       "id": 23,
       "title": "RNDR/JPY",
-      "copyright": "181.1円",
-      "expiration_date": "-0.44%",
+      "copyright": "182.0円",
+      "expiration_date": "+0.39%",
       "catchcopy": "レンダートークン"
     },
     {
       "id": 24,
       "title": "FLR/JPY",
-      "copyright": "0.693円",
-      "expiration_date": "+6.94%",
+      "copyright": "0.690円",
+      "expiration_date": "-0.58%",
       "catchcopy": "フレア"
     },
     {
       "id": 25,
       "title": "IMX/JPY",
-      "copyright": "11.4円",
-      "expiration_date": "0.00%",
+      "copyright": "11.2円",
+      "expiration_date": "-1.75%",
       "catchcopy": "イミュータブル"
     },
     {
       "id": 26,
       "title": "GRT/JPY",
-      "copyright": "2.31円",
-      "expiration_date": "+0.87%",
+      "copyright": "2.28円",
+      "expiration_date": "-1.30%",
       "catchcopy": "ザ・グラフ"
     },
     {
       "id": 27,
       "title": "XTZ/JPY",
-      "copyright": "30.2円",
-      "expiration_date": "-1.31%",
+      "copyright": "30.5円",
+      "expiration_date": "+0.99%",
       "catchcopy": "テゾス"
     },
     {
       "id": 28,
       "title": "SAND/JPY",
-      "copyright": "4.48円",
-      "expiration_date": "-1.32%",
+      "copyright": "4.49円",
+      "expiration_date": "+0.22%",
       "catchcopy": "ザ・サンドボックス"
     },
     {
       "id": 29,
       "title": "MANA/JPY",
-      "copyright": "8.02円",
-      "expiration_date": "-1.35%",
+      "copyright": "7.93円",
+      "expiration_date": "-1.12%",
       "catchcopy": "ディセントラランド"
     },
     {
       "id": 30,
       "title": "APE/JPY",
-      "copyright": "8.1円",
-      "expiration_date": "-1.22%",
+      "copyright": "7.9円",
+      "expiration_date": "-1.25%",
       "catchcopy": "エイプコイン"
     },
     {
@@ -220,50 +220,50 @@
     {
       "id": 32,
       "title": "CHZ/JPY",
-      "copyright": "1.11円",
-      "expiration_date": "0.00%",
+      "copyright": "1.09円",
+      "expiration_date": "-1.80%",
       "catchcopy": "チリーズ"
     },
     {
       "id": 33,
       "title": "BAT/JPY",
-      "copyright": "9.31円",
-      "expiration_date": "+2.99%",
+      "copyright": "9.27円",
+      "expiration_date": "-0.32%",
       "catchcopy": "ベーシックアテンショントークン"
     },
     {
       "id": 34,
       "title": "MASK/JPY",
       "copyright": "36.4円",
-      "expiration_date": "-1.89%",
+      "expiration_date": "0.00%",
       "catchcopy": "マスクネットワーク"
     },
     {
       "id": 35,
       "title": "LSK/JPY",
-      "copyright": "18.5円",
-      "expiration_date": "0.00%",
+      "copyright": "18.4円",
+      "expiration_date": "-0.54%",
       "catchcopy": "リスク"
     },
     {
       "id": 36,
       "title": "XYM/JPY",
-      "copyright": "0.38円",
-      "expiration_date": "0.00%",
+      "copyright": "0.37円",
+      "expiration_date": "-2.63%",
       "catchcopy": "シンボル"
     },
     {
       "id": 37,
       "title": "XEM/JPY",
-      "copyright": "0.055円",
-      "expiration_date": "+1.85%",
+      "copyright": "0.054円",
+      "expiration_date": "0.00%",
       "catchcopy": "ネム"
     },
     {
       "id": 38,
       "title": "MONA/JPY",
-      "copyright": "7.175円",
-      "expiration_date": "-0.37%",
+      "copyright": "7.066円",
+      "expiration_date": "-1.52%",
       "catchcopy": "モナコイン"
     },
     {
@@ -276,29 +276,29 @@
     {
       "id": 40,
       "title": "DAI/JPY",
-      "copyright": "161.5円",
-      "expiration_date": "+0.06%",
+      "copyright": "161.4円",
+      "expiration_date": "0.00%",
       "catchcopy": "ダイ"
     },
     {
       "id": 41,
       "title": "ZPG/JPY",
-      "copyright": "19,272.88円",
-      "expiration_date": "0.00%",
+      "copyright": "19,330.50円",
+      "expiration_date": "+0.30%",
       "catchcopy": "ジパングコイン"
     },
     {
       "id": 42,
       "title": "ZPGAG/JPY",
-      "copyright": "226.6円",
-      "expiration_date": "0.00%",
+      "copyright": "227.2円",
+      "expiration_date": "+0.26%",
       "catchcopy": "ジパングコインシルバー"
     },
     {
       "id": 43,
       "title": "ZPGPT/JPY",
-      "copyright": "6,759円",
-      "expiration_date": "+0.01%",
+      "copyright": "6,786円",
+      "expiration_date": "+0.41%",
       "catchcopy": "ジパングコインプラチナ"
     }
   ]
