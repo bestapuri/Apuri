@@ -3,25 +3,25 @@
     {
       "id": 1,
       "title": "USD",
-      "copyright": "162.42",
-      "expiration_date": "160.42",
-      "expiration_date_text": "161.42",
+      "copyright": "162.99",
+      "expiration_date": "160.99",
+      "expiration_date_text": "161.99",
       "catchcopy": "米ドル"
     },
     {
       "id": 2,
       "title": "GBP",
-      "copyright": "212.49",
-      "expiration_date": "204.49",
-      "expiration_date_text": "208.49",
+      "copyright": "212.04",
+      "expiration_date": "204.04",
+      "expiration_date_text": "208.04",
       "catchcopy": "英ポンド"
     },
     {
       "id": 3,
       "title": "EUR",
-      "copyright": "175.54",
-      "expiration_date": "172.54",
-      "expiration_date_text": "174.04",
+      "copyright": "175.49",
+      "expiration_date": "172.49",
+      "expiration_date_text": "173.99",
       "catchcopy": "ユーロ"
     },
     {
@@ -35,65 +35,65 @@
     {
       "id": 5,
       "title": "CHF",
-      "copyright": "187.86",
-      "expiration_date": "186.06",
-      "expiration_date_text": "186.96",
+      "copyright": "187.74",
+      "expiration_date": "185.94",
+      "expiration_date_text": "186.84",
       "catchcopy": "スイスフラン"
     },
     {
       "id": 6,
       "title": "SEK",
-      "copyright": "15.84",
-      "expiration_date": "15.04",
-      "expiration_date_text": "15.44",
+      "copyright": "15.76",
+      "expiration_date": "14.96",
+      "expiration_date_text": "15.36",
       "catchcopy": "スウェーデンクローネ"
     },
     {
       "id": 7,
       "title": "DKK",
-      "copyright": "23.58",
-      "expiration_date": "22.98",
-      "expiration_date_text": "23.28",
+      "copyright": "23.57",
+      "expiration_date": "22.97",
+      "expiration_date_text": "23.27",
       "catchcopy": "デンマーククローネ"
     },
     {
       "id": 8,
       "title": "NOK",
-      "copyright": "16.49",
-      "expiration_date": "15.89",
-      "expiration_date_text": "16.19",
+      "copyright": "16.38",
+      "expiration_date": "15.78",
+      "expiration_date_text": "16.08",
       "catchcopy": "ノルウェークローネ"
     },
     {
       "id": 9,
       "title": "AUD",
-      "copyright": "107.84",
-      "expiration_date": "102.84",
-      "expiration_date_text": "105.34",
+      "copyright": "106.95",
+      "expiration_date": "101.95",
+      "expiration_date_text": "104.45",
       "catchcopy": "オーストラリアドル"
     },
     {
       "id": 10,
       "title": "NZD",
-      "copyright": "89.47",
-      "expiration_date": "84.37",
-      "expiration_date_text": "86.92",
+      "copyright": "89.12",
+      "expiration_date": "84.02",
+      "expiration_date_text": "86.57",
       "catchcopy": "ニュージーランドドル"
     },
     {
       "id": 11,
       "title": "ZAR",
-      "copyright": "11.75",
-      "expiration_date": "6.75",
-      "expiration_date_text": "9.25",
+      "copyright": "11.69",
+      "expiration_date": "6.69",
+      "expiration_date_text": "9.19",
       "catchcopy": "南アフリカランド"
     },
     {
       "id": 12,
       "title": "BHD",
-      "copyright": "436.28",
-      "expiration_date": "420.28",
-      "expiration_date_text": "428.28",
+      "copyright": "437.57",
+      "expiration_date": "421.57",
+      "expiration_date_text": "429.57",
       "catchcopy": "バーレーンディナール"
     },
     {
@@ -107,25 +107,25 @@
     {
       "id": 14,
       "title": "CNY",
-      "copyright": "24.44",
-      "expiration_date": "23.84",
-      "expiration_date_text": "24.14",
+      "copyright": "24.49",
+      "expiration_date": "23.89",
+      "expiration_date_text": "24.19",
       "catchcopy": "中国人民元"
     },
     {
       "id": 15,
       "title": "HKD",
-      "copyright": "21.04",
-      "expiration_date": "20.18",
-      "expiration_date_text": "20.61",
+      "copyright": "21.11",
+      "expiration_date": "20.25",
+      "expiration_date_text": "20.68",
       "catchcopy": "香港ドル"
     },
     {
       "id": 16,
       "title": "INR",
-      "copyright": "2.12",
+      "copyright": "2.13",
       "expiration_date": "*****",
-      "expiration_date_text": "1.75",
+      "expiration_date_text": "1.76",
       "catchcopy": "インドルピー"
     },
     {
@@ -139,17 +139,17 @@
     {
       "id": 18,
       "title": "PHP",
-      "copyright": "2.64",
+      "copyright": "2.65",
       "expiration_date": "*****",
-      "expiration_date_text": "2.52",
+      "expiration_date_text": "2.53",
       "catchcopy": "フィリピンペソ"
     },
     {
       "id": 19,
       "title": "SGD",
-      "copyright": "125.31",
-      "expiration_date": "123.65",
-      "expiration_date_text": "124.48",
+      "copyright": "125.47",
+      "expiration_date": "123.81",
+      "expiration_date_text": "124.64",
       "catchcopy": "シンガポールドル"
     },
     {
@@ -171,41 +171,41 @@
     {
       "id": 22,
       "title": "KWD",
-      "copyright": "529.89",
-      "expiration_date": "513.89",
-      "expiration_date_text": "521.89",
+      "copyright": "531.22",
+      "expiration_date": "515.22",
+      "expiration_date_text": "523.22",
       "catchcopy": "クウェートディナール"
     },
     {
       "id": 23,
       "title": "SAR",
-      "copyright": "43.81",
-      "expiration_date": "42.21",
-      "expiration_date_text": "43.01",
+      "copyright": "43.96",
+      "expiration_date": "42.36",
+      "expiration_date_text": "43.16",
       "catchcopy": "サウジアラビアリアル"
     },
     {
       "id": 24,
       "title": "AED",
-      "copyright": "44.63",
-      "expiration_date": "43.27",
-      "expiration_date_text": "43.95",
+      "copyright": "44.79",
+      "expiration_date": "43.43",
+      "expiration_date_text": "44.11",
       "catchcopy": "UAEディルハム"
     },
     {
       "id": 25,
       "title": "MXN",
-      "copyright": "9.14",
-      "expiration_date": "7.14",
-      "expiration_date_text": "8.14",
+      "copyright": "9.18",
+      "expiration_date": "7.18",
+      "expiration_date_text": "8.18",
       "catchcopy": "メキシコペソ"
     },
     {
       "id": 26,
       "title": "PGK",
-      "copyright": "36.38",
+      "copyright": "36.51",
       "expiration_date": "*****",
-      "expiration_date_text": "35.88",
+      "expiration_date_text": "36.01",
       "catchcopy": "パプアニューギニアキナ"
     },
     {
@@ -219,31 +219,31 @@
     {
       "id": 28,
       "title": "CZK",
-      "copyright": "7.23",
-      "expiration_date": "6.99",
-      "expiration_date_text": "7.11",
+      "copyright": "7.22",
+      "expiration_date": "6.98",
+      "expiration_date_text": "7.10",
       "catchcopy": "チェココロナ"
     },
     {
       "id": 29,
       "title": "PLN",
-      "copyright": "40.21",
-      "expiration_date": "37.81",
-      "expiration_date_text": "39.01",
+      "copyright": "40.16",
+      "expiration_date": "37.76",
+      "expiration_date_text": "38.96",
       "catchcopy": "ポーランドズロチ"
     },
     {
       "id": 30,
       "title": "TRY",
-      "copyright": "4.15",
-      "expiration_date": "2.15",
-      "expiration_date_text": "3.15",
+      "copyright": "4.17",
+      "expiration_date": "2.17",
+      "expiration_date_text": "3.17",
       "catchcopy": "トルコリラ"
     },
     {
       "id": 31,
       "title": "TWD",
-      "copyright": "4.89",
+      "copyright": "4.9",
       "expiration_date": "0",
       "expiration_date_text": "0",
       "catchcopy": "台湾ドル"
@@ -251,7 +251,7 @@
     {
       "id": 32,
       "title": "KRW(100)",
-      "copyright": "12.23",
+      "copyright": "12.19",
       "expiration_date": "0",
       "expiration_date_text": "0",
       "catchcopy": "韓国ウォン"
@@ -267,7 +267,7 @@
     {
       "id": 34,
       "title": "MYR",
-      "copyright": "38.64",
+      "copyright": "38.79",
       "expiration_date": "0",
       "expiration_date_text": "0",
       "catchcopy": "マレーシアリンギ"
@@ -283,7 +283,7 @@
     {
       "id": 36,
       "title": "BRL",
-      "copyright": "28.1",
+      "copyright": "28.07",
       "expiration_date": "0",
       "expiration_date_text": "0",
       "catchcopy": "ブラジルレアル"
@@ -307,7 +307,7 @@
     {
       "id": 39,
       "title": "RUB",
-      "copyright": "1.95",
+      "copyright": "1.94",
       "expiration_date": "0",
       "expiration_date_text": "0",
       "catchcopy": "ロシアルーブル"
