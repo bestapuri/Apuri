@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "units": [
     {
       "key": "g",
@@ -30,13 +30,13 @@
       "rows": [
         {
           "type": "금 24K",
-          "buy_per_gram": 170933,
-          "sell_per_gram": 158087
+          "buy_per_gram": 170133,
+          "sell_per_gram": 157894
         },
         {
           "type": "금 18K",
-          "buy_per_gram": 128200,
-          "sell_per_gram": 118565
+          "buy_per_gram": 127600,
+          "sell_per_gram": 118420
         }
       ]
     },
@@ -46,13 +46,13 @@
       "rows": [
         {
           "type": "은 999",
-          "buy_per_gram": 2045,
-          "sell_per_gram": 1866
+          "buy_per_gram": 2053,
+          "sell_per_gram": 1865
         },
         {
           "type": "은 925",
-          "buy_per_gram": 1892,
-          "sell_per_gram": 1726
+          "buy_per_gram": 1899,
+          "sell_per_gram": 1725
         }
       ]
     },
@@ -62,13 +62,13 @@
       "rows": [
         {
           "type": "백금 Pt1000",
-          "buy_per_gram": 60800,
-          "sell_per_gram": 56710
+          "buy_per_gram": 61333,
+          "sell_per_gram": 57342
         },
         {
           "type": "백금 Pt950",
-          "buy_per_gram": 57760,
-          "sell_per_gram": 53875
+          "buy_per_gram": 58266,
+          "sell_per_gram": 54475
         }
       ]
     }
