@@ -3,25 +3,25 @@
     {
       "id": 1,
       "title": "金",
-      "copyright": "20810",
-      "yesterday": "20,453円",
-      "expiration_date_text": "+90円",
+      "copyright": "20963",
+      "yesterday": "20,606円",
+      "expiration_date_text": "+153円",
       "catchcopy": "JPY/g"
     },
     {
       "id": 2,
       "title": "銀",
-      "copyright": "249.48",
-      "yesterday": "232.43円",
-      "expiration_date_text": "+2.42円",
+      "copyright": "252.45",
+      "yesterday": "235.40円",
+      "expiration_date_text": "+2.97円",
       "catchcopy": "JPY/g"
     },
     {
       "id": 3,
       "title": "白金",
-      "copyright": "7890",
-      "yesterday": "7,467円",
-      "expiration_date_text": "+127円",
+      "copyright": "8075",
+      "yesterday": "7,652円",
+      "expiration_date_text": "+185円",
       "catchcopy": "JPY/g"
     }
   ]
