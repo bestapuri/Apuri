@@ -5,13 +5,13 @@
     "symbol": "USD/oz",
     "current_price": 3641.99,
     "bid_price": 3639.45,
-    "price_change_24h": 2.69,
-    "krw_per_gram": 156267,
-    "krw_per_gram_change_24h": 69.73,
-    "usd_krw": 1333.31,
-    "usd_krw_change": -0.39,
-    "premium_pct": 7.51,
-    "date": "2026-12-25"
+    "price_change_24h": 0,
+    "krw_per_gram": 156265,
+    "krw_per_gram_change_24h": -5.85,
+    "usd_krw": 1333.17,
+    "usd_krw_change": -0.05,
+    "premium_pct": 7,
+    "date": "2026-12-26"
   },
   {
     "id": "XAG",
@@ -21,11 +21,11 @@
     "bid_price": 42.45,
     "price_change_24h": 0,
     "krw_per_gram": 1827,
-    "krw_per_gram_change_24h": -0.53,
-    "usd_krw": 1333.31,
-    "usd_krw_change": -0.39,
-    "premium_pct": 10.45,
-    "date": "2026-12-25"
+    "krw_per_gram_change_24h": -0.07,
+    "usd_krw": 1333.17,
+    "usd_krw_change": -0.05,
+    "premium_pct": 10.02,
+    "date": "2026-12-26"
   },
   {
     "id": "XPT",
@@ -34,11 +34,11 @@
     "current_price": 1386.33,
     "bid_price": 1379.26,
     "price_change_24h": 0,
-    "krw_per_gram": 59438.83,
-    "krw_per_gram_change_24h": -17.38,
-    "usd_krw": 1333.31,
-    "usd_krw_change": -0.39,
-    "premium_pct": 7.67,
-    "date": "2026-12-25"
+    "krw_per_gram": 59437.94,
+    "krw_per_gram_change_24h": -2.23,
+    "usd_krw": 1333.17,
+    "usd_krw_change": -0.05,
+    "premium_pct": 7.23,
+    "date": "2026-12-26"
   }
 ]
